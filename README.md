@@ -2,7 +2,7 @@
 
 FiveM scripts for **ESX Legacy, QBCore and Qbox**: jobs, activities and tools for roleplay servers.
 
-🛒 **Shop:** https://pepper-scripts.tebex.store · 🎬 **Trailers:** https://www.youtube.com/@PepperScriptsFiveM · 💬 **Discord:** https://discord.gg/6NaFJWKDYu
+🛒 **Shop:** https://pepperscripts.de · 🎬 **Trailers:** https://www.youtube.com/@PepperScriptsFiveM · 💬 **Discord:** https://discord.gg/6NaFJWKDYu
 
 ## Free scripts
 
@@ -17,12 +17,12 @@ FiveM scripts for **ESX Legacy, QBCore and Qbox**: jobs, activities and tools fo
 
 | Script | What it does | Framework |
 |---|---|---|
-| [Pepper Fishing](https://pepper-scripts.tebex.store/package/7716205) | Fight minigame with line tension, 83 fish species, 12 boss fish, levels 1–100 | ESX Legacy, QBCore, Qbox |
-| [Pepper Racing](https://pepper-scripts.tebex.store/package/7707754) | Racing tablet with 6 race modes, in-game track editor, 4 tracks included | ESX Legacy, QBCore, Qbox |
-| [Pepper Poker](https://pepper-scripts.tebex.store/package/7715144) | Texas Hold'em for 2 to 8 players | ESX Legacy, QBCore, Qbox |
+| [Pepper Fishing](https://pepperscripts.de/en/scripts/fishing/) | Fight minigame with line tension, 83 fish species, 12 boss fish, levels 1–100 | ESX Legacy, QBCore, Qbox |
+| [Pepper Racing](https://pepperscripts.de/en/scripts/racing/) | Racing tablet with 6 race modes, in-game track editor, 4 tracks included | ESX Legacy, QBCore, Qbox |
+| [Pepper Poker](https://pepperscripts.de/en/scripts/poker/) | Texas Hold'em for 2 to 8 players | ESX Legacy, QBCore, Qbox |
 | Pepper Farmer | A farming career with 100 levels | ESX Legacy, QBCore, Qbox |
 | Pepper Trucking, Taxi, Bus | Career jobs with 50 levels each | ESX Legacy |
-| [Pepper HUD](https://pepper-scripts.tebex.store/package/7706585) | HUD | ESX, QBCore |
+| [Pepper HUD](https://pepperscripts.de/en/scripts/hud/) | HUD | ESX, QBCore |
 
 Paid scripts are a one-time purchase with updates included, delivered through the Cfx.re Portal.
 
